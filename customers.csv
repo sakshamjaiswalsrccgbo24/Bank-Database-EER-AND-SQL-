@@ -1,0 +1,16 @@
+Customer_ID,First_Name,Last_Name,Email,Phone,Date_of_Birth,Gender,City,State,KYC_Status,Credit_Score
+1,Rahul,Sharma,rahul.sharma@gmail.com,9876543210,1990-05-15,Male,Mumbai,Maharashtra,Verified,750
+2,Priya,Patel,priya.patel@yahoo.com,9876543211,1992-08-20,Female,Ahmedabad,Gujarat,Verified,780
+3,Amit,Kumar,amit.kumar@outlook.com,9876543212,1988-03-12,Male,Chandigarh,Chandigarh,Verified,680
+4,Sneha,Reddy,sneha.reddy@gmail.com,9876543213,1995-11-08,Female,Hyderabad,Telangana,Verified,720
+5,Rajesh,Singh,rajesh.singh@hotmail.com,9876543214,1985-07-25,Male,Bangalore,Karnataka,Verified,650
+6,Neha,Gupta,neha.gupta@gmail.com,9876543215,1993-12-30,Female,Delhi,Delhi,Verified,790
+7,Vikas,Mehta,vikas.mehta@gmail.com,9876543216,1987-02-14,Male,Pune,Maharashtra,Verified,700
+8,Anjali,Nair,anjali.nair@yahoo.com,9876543217,1994-09-05,Female,Kochi,Kerala,Verified,760
+9,Karan,Chopra,karan.chopra@gmail.com,9876543218,1991-06-18,Male,Jaipur,Rajasthan,Verified,670
+10,Divya,Joshi,divya.joshi@gmail.com,9876543219,1996-04-22,Female,Ahmedabad,Gujarat,Verified,740
+11,Sanjay,Verma,sanjay.verma@outlook.com,9876543220,1989-01-09,Male,Chennai,Tamil Nadu,Pending,
+12,Pooja,Agarwal,pooja.agarwal@gmail.com,9876543221,1992-10-11,Female,Mumbai,Maharashtra,Verified,770
+13,Manish,Khanna,manish.khanna@gmail.com,9876543222,1986-08-17,Male,Surat,Gujarat,Verified,620
+14,Ritu,Malhotra,ritu.malhotra@yahoo.com,9876543223,1994-05-28,Female,Shimla,Himachal Pradesh,Verified,755
+15,Arun,Desai,arun.desai@gmail.com,9876543224,1990-03-03,Male,Bangalore,Karnataka,Verified,690

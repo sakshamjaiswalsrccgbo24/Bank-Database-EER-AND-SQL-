@@ -1,0 +1,9 @@
+Branch_ID,Branch_Code,Branch_Name,Branch_Type,City,State,Manager_Name,Opening_Date
+1,BR001,Anand Main Branch,Full Service,Anand,Gujarat,Rajesh Kumar,2020-01-15
+2,BR002,Ahmedabad CG Road,Full Service,Ahmedabad,Gujarat,Priya Patel,2020-03-20
+3,BR003,Mumbai BKC,Full Service,Mumbai,Maharashtra,Amit Shah,2020-06-10
+4,BR004,Delhi Connaught Place,Full Service,New Delhi,Delhi,Neha Sharma,2020-08-05
+5,BR005,Bangalore Indiranagar,Full Service,Bangalore,Karnataka,Kiran Rao,2021-01-12
+6,BR006,Surat Ring Road,Mini,Surat,Gujarat,Meera Desai,2021-04-20
+7,BR007,Pune Hinjewadi,Digital Only,Pune,Maharashtra,Vikram Singh,2021-09-15
+8,BR008,Chennai Anna Nagar,Full Service,Chennai,Tamil Nadu,Lakshmi Iyer,2022-02-01

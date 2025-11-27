@@ -1,0 +1,16 @@
+UPI_Transaction_ID,Customer_ID,UPI_ID,Transaction_Type,Amount,Merchant_Name,Transaction_Date,Status,Category
+1,1,rahul.sharma@paytm,Pay,850,Zepto,2024-11-10 14:30,Success,P2M
+2,1,rahul.sharma@paytm,Pay,1200,Zomato,2024-11-11 18:30,Success,P2M
+3,2,priya.patel@phonepe,Pay,2500,Swiggy,2024-11-12 10:15,Success,P2M
+4,2,priya.patel@phonepe,Pay,1850,Jio Recharge,2024-11-13 14:20,Success,Bill Payment
+5,4,sneha.reddy@paytm,Pay,450,BookMyShow,2024-11-14 15:45,Success,P2M
+6,5,rajesh.singh@gpay,Pay,3500,Big Basket,2024-11-15 19:20,Success,P2M
+7,6,neha.gupta@paytm,Pay,5000,Freelance Client,2024-11-16 09:00,Success,P2P
+8,9,karan.chopra@phonepe,Pay,2200,Tata Sky,2024-11-17 10:30,Success,Bill Payment
+9,10,divya.joshi@gpay,Pay,650,Dunzo,2024-11-18 16:45,Success,P2M
+10,1,rahul.sharma@paytm,Pay,299,Netflix,2024-11-19 12:00,Success,Bill Payment
+11,2,priya.patel@phonepe,Pay,199,Amazon Prime,2024-11-20 14:30,Success,Bill Payment
+12,6,neha.gupta@paytm,Pay,4500,Flipkart,2024-11-21 10:20,Success,P2M
+13,8,anjali.nair@gpay,Pay,1500,Myntra,2024-11-22 18:45,Success,P2M
+14,12,pooja.agarwal@paytm,Pay,8000,Rent from Tenant,2024-11-23 09:00,Success,P2P
+15,5,rajesh.singh@gpay,Pay,850,Uber,2024-11-24 22:15,Failed,P2M

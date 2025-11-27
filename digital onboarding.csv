@@ -1,0 +1,19 @@
+Onboarding_ID,Customer_ID,Application_Number,Onboarding_Channel,Current_Stage,Onboarding_Status,Time_to_Complete_Minutes
+1,1,ONB2023010001,Mobile App,Completed,Completed,45
+2,2,ONB2023020001,Mobile App,Completed,Completed,70
+3,3,ONB2023030001,Website,Completed,Completed,50
+4,4,ONB2023040001,Mobile App,Completed,Completed,35
+5,5,ONB2023050001,Agent Assisted,Completed,Completed,75
+6,6,ONB2023060001,Mobile App,Completed,Completed,40
+7,7,ONB2023070001,Website,Completed,Completed,65
+8,8,ONB2023080001,Mobile App,Completed,Completed,35
+9,9,ONB2023090001,Mobile App,Completed,Completed,55
+10,10,ONB2023100001,Website,Completed,Completed,55
+11,11,ONB2024010001,Mobile App,KYC Upload,In Progress,
+12,12,ONB2024020001,Mobile App,Completed,Completed,35
+13,13,ONB2024030001,Agent Assisted,Completed,Completed,90
+14,14,ONB2024040001,Mobile App,Completed,Completed,45
+15,15,ONB2024050001,Website,Completed,Completed,55
+16,,ONB2024110001,Mobile App,Personal Details,In Progress,
+17,,ONB2024110002,Website,Address Verification,In Progress,
+18,,ONB2024110003,Mobile App,KYC Upload,Abandoned,

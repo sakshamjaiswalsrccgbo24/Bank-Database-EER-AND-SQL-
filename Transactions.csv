@@ -1,0 +1,26 @@
+Transaction_ID,Account_ID,Transaction_Type,Transaction_Category,Amount,Transaction_Date,Channel,Status
+1,1,Credit,Deposit,50000,2024-11-18 10:30,Internet Banking,Success
+2,2,Debit,UPI,2500,2024-11-19 10:15,Mobile App,Success
+3,3,Credit,Transfer,100000,2024-11-20 16:45,NEFT,Success
+4,4,Debit,Bill Payment,1200,2024-11-21 11:20,Mobile App,Success
+5,5,Debit,EMI,20150,2024-11-22 09:30,Auto-Debit,Success
+6,6,Credit,Deposit,35000,2024-11-23 15:10,IMPS,Success
+7,7,Debit,Transfer,50000,2024-11-24 13:40,RTGS,Success
+8,8,Credit,Interest Credit,245,2024-11-25 12:25,Internet Banking,Success
+9,9,Debit,ATM,5000,2024-11-26 10:50,ATM,Success
+10,10,Credit,Deposit,25000,2024-11-27 14:15,Branch,Success
+11,1,Debit,UPI,850,2024-11-28 18:30,Mobile App,Success
+12,2,Debit,Bill Payment,1850,2024-11-29 14:20,Mobile App,Success
+13,6,Debit,EMI,30800,2024-11-30 00:05,NACH,Success
+14,13,Credit,Transfer,125000,2024-12-01 09:45,RTGS,Success
+15,3,Debit,UPI,1200,2024-12-02 18:15,Mobile App,Success
+16,1,Debit,UPI,450,2024-12-03 20:15,Mobile App,Success
+17,4,Debit,UPI,3500,2024-12-04 15:45,Mobile App,Success
+18,8,Debit,Transfer,15000,2024-12-05 11:30,IMPS,Success
+19,14,Credit,Deposit,40000,2024-12-06 15:35,NEFT,Success
+20,15,Debit,UPI,650,2024-12-07 16:45,Mobile App,Success
+21,3,Debit,Withdrawal,25000,2024-12-08 13:10,Branch,Success
+22,5,Debit,UPI,3500,2024-12-09 19:20,Mobile App,Success
+23,9,Debit,Bill Payment,2200,2024-12-10 10:30,Mobile App,Success
+24,10,Debit,UPI,650,2024-12-11 16:45,Mobile App,Success
+25,7,Credit,Transfer,85000,2024-12-12 14:50,NEFT,Success

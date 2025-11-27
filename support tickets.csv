@@ -1,0 +1,9 @@
+Ticket_ID,Customer_ID,Ticket_Number,Issue_Category,Priority,Status,Created_Date,Channel
+1,1,TKT2024110001,Transaction,High,Resolved,2024-11-18,App
+2,5,TKT2024110002,Loan,Medium,Resolved,2024-11-19,Phone
+3,11,TKT2024110003,Account,Medium,In Progress,2024-11-20,Email
+4,2,TKT2024110004,Technical,High,Resolved,2024-11-21,Chat
+5,9,TKT2024110005,Card,Low,Resolved,2024-11-22,Branch
+6,4,TKT2024110006,General Inquiry,Low,Closed,2024-11-23,App
+7,13,TKT2024110007,Loan,Medium,Open,2024-11-24,Email
+8,6,TKT2024110008,Transaction,High,Escalated,2024-11-24,Phone

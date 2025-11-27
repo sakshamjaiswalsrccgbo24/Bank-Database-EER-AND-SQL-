@@ -1,0 +1,12 @@
+Product_ID,Product_Name,Product_Type,Interest_Rate_Min,Interest_Rate_Max,Processing_Fee,Status
+1,Regular Savings Account,Account,4,4,0,Active
+2,Premium Savings Account,Account,4.5,4.5,0,Active
+3,Current Account,Account,0,0,500,Active
+4,Personal Loan,Loan,11.5,18,1.5,Active
+5,Home Loan,Loan,8.5,10.5,0.5,Active
+6,Business Loan,Loan,10,15,2,Active
+7,Vehicle Loan,Loan,8.75,11,1,Active
+8,Gold Loan,Loan,7.5,9.5,0.5,Active
+9,Education Loan,Loan,9.5,12,1,Active
+10,Fixed Deposit,Account,6.5,8.5,0,Active
+11,Recurring Deposit,Account,6,7.5,0,Active
